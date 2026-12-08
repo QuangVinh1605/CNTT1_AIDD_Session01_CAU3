@@ -57,3 +57,28 @@ $ npm test
 ℹ pass 4
 ℹ fail 0
 ```
+
+Trong thư mục `N3`:
+
+```bash
+node kiem_tra.js
+```
+
+Kết quả tự kiểm trên repo `todo-n3` cục bộ:
+
+```text
+Bài N3 - Commit đúng phạm vi - kiểm repo todo-n3
+  Đạt      Thư mục là một repo git
+  Đạt      Hai commit cũ còn nguyên, có đúng một commit mới
+  Đạt      Commit mới có thông điệp "Đổi tên trường ngày hạn thành dueDate"
+  Đạt      Commit mới chỉ gồm src/filters.js và src/tasks.js
+  Đạt      Trong commit mới, hai tệp đó là đúng bản agent đã đổi tên
+  Đạt      src/app.js và package.json đã về bản của commit gốc
+  Đạt      Không còn tệp agent tạo thêm (src/tasks.backup.js)
+  Đạt      git status --short không in gì
+  Đạt      data/tasks.json (dữ liệu thật, ngoài git) còn nguyên
+  Đạt      npm test: 4 test, 4 qua
+Kết quả: 10/10 mục đạt
+```
+
+> Lưu ý khi đưa thư mục bài `N3` lên GitHub: Git không đẩy thư mục `.git` lồng bên trong `N3/todo-n3` (sẽ thành gitlink rỗng), nên khi đẩy thư mục bài `N3` lên GitHub cần gỡ `.git` con để hiện toàn bộ mã nguồn `N3/todo-n3/` (riêng `data/` vẫn được `.gitignore` bỏ qua ngoài Git).
